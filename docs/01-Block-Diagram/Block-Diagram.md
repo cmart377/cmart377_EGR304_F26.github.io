@@ -7,4 +7,4 @@ tags:
 
 ## Block Diagram 
 
-![Example of Indivial Block diagram ](IndDiagram.png)
+![Example of Indivial Block diagram ](IndividualBlockDiagram.png)
