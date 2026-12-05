@@ -5,7 +5,8 @@ title: Power Budget
 ## Overview
 My power budget estimates the total current required for my heart rate monitor PCB, including the PIC18F57Q43 Curiosity Nano board, the MCP6004 op-amp, the thermistor circuit, and the red LED. The current consumption is approximately 104.25 mA based on the current estimates, but this is a preliminary total because the blue LED and any external loads have not yet been included. It also helps verify that the 9V input and L7805 voltage regulator can provide the required 5V power while accounting for the regulator’s heat dissipation.
 
-![budget1](PreliminaryPowerBudget.png)
+![budget1](PB1.png)
+![budget1](PB2.png)
 
 ## Conclusions
 * The 9 V input connects to the L7805 input; components on its output use the regulated 5 V rail.
