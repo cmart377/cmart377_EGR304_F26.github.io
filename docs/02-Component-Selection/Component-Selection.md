@@ -163,7 +163,20 @@ title: Component Selection
     | Comfortably supports 5A | Its 2.0 mm center pin size may not fit a 2.1 mm. |
     | Already in possession.| Requires careful placement on PCB edge. |
     | Has a normally closed internal switch contact. | Polarity is not enforced. |
+
+1. Würth Elektronik 694106301002 Power Jack 
+
+    ![](694106301002.png)
+
+    * $0.97/each
+    * [Link to product](https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/694106301002/5047522)
+
+    | Pros                                                     | Cons                |
+    | ---------------------------------------------------------| ------------------- |
+    | Designed for standard 5.5 x 2.1 mm DC plugs. | Requires positioning at the PCB edge. |
+    | Through-hole right-angle mounting. | Lower 3.5 A current rating compared with the PJ-002AH's 5 A. |
+    | Rated for 24 V DC. | Different physical dimensions from the PJ-002AH. |
    
 **Choice:** Option 1:  Texas Instruments PJ-102AH Power Jack 
 
-**Rationale:** Texas Instruments PJ-102AH Power Jack was chosen because it is already in my possession and may work with my backup wall power adapter. If the selected power jack does not work, I will order the other one as a backup to ensure a component malfunction does not play a bigger role in the project delay. 
+**Rationale:** The Texas Instruments PJ-102AH Power Jack was chosen because it is already in my possession and may work with my backup wall power adapter. If the selected power jack does not work, I will order the other one as a backup to ensure a component malfunction does not play a bigger role in the project delay. 
