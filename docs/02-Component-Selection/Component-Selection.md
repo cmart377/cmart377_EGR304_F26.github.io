@@ -84,7 +84,7 @@ title: Component Selection
     | Pros                                                     | Cons                |
     | ---------------------------------------------------------| ------------------- |
     | Supplies 9 V DC and is intended for continuous equipment power. | The jack's inner diameter is 2.0 mm, while the adapter plug is listed as 2.1 mm. |
-    | Lower input voltage than 12 V reduces the regulator's voltage drop and heat. | Its center-negative connector may not match the barrel jack. |
+    | A lower input voltage than 12 V reduces the regulator's voltage drop and heat. | Its center-negative connector may not match the barrel jack. |
     | Listed output current is 1.3 A. | A linear regulator will still dissipate heat, and the actual current demand must be calculated. |
    
 **Choice:** Option 1:  WALL ADAPTER 9VDC 1A, 5.5X2.1MM External Power Supply 
@@ -118,6 +118,19 @@ title: Component Selection
     | Works with 5V supply | Output does not reach the positive supply rail. |
     | Easy to socket and replace | 	Higher supply current than the MCP6004. |
     | Four amplifier sections in one chip | Not a dedicated comparator; switching behavior needs testing. |
+
+1. Texas Instruments TLC274CN Op amp
+
+    ![](TLC274CN.png)
+
+    * $3.37/each
+    * [Link to product](https://www.digikey.com/en/products/detail/texas-instruments/TLC274CN/277471?)
+
+    | Pros                                                     | Cons                |
+    | ---------------------------------------------------------| ------------------- |
+    | Works with 5V supply | Output does not reach the positive supply rail. |
+    | Four amplifiers in 1 chip | Very expensive |
+    | High input impedance | High supply  current |
    
 **Choice:** Option 1:  Microchip Technology MCP6004-I/P Op Amp
 
