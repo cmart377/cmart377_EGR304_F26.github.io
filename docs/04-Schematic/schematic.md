@@ -8,7 +8,7 @@ This PCB is designed to support team 204's Heart Rate Monitor. Its purpose is to
 
 
 ![Schematic](SubsystemSchematicDesign.png){style width:"210" height:"297;"}
-**Figure 1:** Should be an image there showing my schematic.
+**Figure 1:** 
 
 
 The schematic as a PDF download is available [*here*](SubsystemSchematicDesign.pdf), and the Zip folder of the project [*here*](SubsystemSchematicDesign.zip).
