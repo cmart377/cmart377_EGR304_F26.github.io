@@ -633,6 +633,15 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#summary-of-final-major-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      Summary of Final Major Components
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -894,6 +903,15 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#summary-of-final-major-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      Summary of Final Major Components
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -947,7 +965,7 @@
 <td style="text-align: left;">PJ-002AH / CP-002AH-ND</td>
 <td style="text-align: left;"><a href="https://sc-b.digikeyassets.com/en/products/detail/same-sky-formerly-cui-devices/PJ-002AH/408446?utm_source">DigiKey</a></td>
 <td style="text-align: left;"><a href="https://www.sameskydevices.com/product/resource/pj-002ah.pdf">datasheet link</a></td>
-<td style="text-align: left;">Tbd if needed</td>
+<td style="text-align: left;">J1</td>
 </tr>
 <tr>
 <td style="text-align: left;">Quad Operational Amplifier, SOIC-14</td>
@@ -980,7 +998,7 @@
 <td style="text-align: left;">Not Specified</td>
 <td style="text-align: left;">PRLTA 109</td>
 <td style="text-align: left;">N/a</td>
-<td style="text-align: left;">D2</td>
+<td style="text-align: left;">D2 &amp; D3</td>
 </tr>
 <tr>
 <td style="text-align: left;">Ceramic Capacitor, 0.33 µF, 0.33 µF ±10% 100V Ceramic Capacitor X7R Radial</td>
@@ -996,13 +1014,13 @@
 <tr>
 <td style="text-align: left;">0.1 µF Ceramic Capacitor, +/-10%, X7R, 50V, 0805 package</td>
 <td style="text-align: left;">10</td>
-<td style="text-align: left;">0.2750</td>
+<td style="text-align: left;">$0.275</td>
 <td style="text-align: left;">$2.75</td>
 <td style="text-align: left;">KEMET</td>
 <td style="text-align: left;">C0805F104K5RACTU</td>
 <td style="text-align: left;"><a href="https://www.digikey.com/en/products/detail/kemet/C320C104K5R5TA/818040">DigiKey</a></td>
 <td style="text-align: left;"><a href="https://yageogroup.com/content/datasheet/asset/file/KEM_C1050_GOLDMAX_X7R">datasheet link</a></td>
-<td style="text-align: left;">C2, C3</td>
+<td style="text-align: left;">C2, C3, C4</td>
 </tr>
 <tr>
 <td style="text-align: left;">SWITCH ROCKER SPST 10A 125V</td>
@@ -1068,7 +1086,7 @@
 <td style="text-align: left;">Not Specified</td>
 <td style="text-align: left;">PRLTA 109</td>
 <td style="text-align: left;">N/a</td>
-<td style="text-align: left;">R1, R2</td>
+<td style="text-align: left;">R1, R2, R4</td>
 </tr>
 <tr>
 <td style="text-align: left;">9V 9 W AC/DC External Wall Mount (Class II) Adapter Fixed Blade Input</td>
@@ -1108,6 +1126,101 @@
 <h2 id="bill-of-materials-excel-image">Bill of Materials Excel Image</h2>
 <p><img alt="" src="../BOMBOM.png" />
 <strong>Figure 2:</strong> Excel Image</p>
+<h2 id="summary-of-final-major-components">Summary of Final Major Components</h2>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Qty</th>
+<th>Unit Cost</th>
+<th>Total Cost</th>
+<th>Manufacturer</th>
+<th>Part Number</th>
+<th>Purchase Link</th>
+<th>Datasheet</th>
+<th>Reference / Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PIC18F57Q43 Curiosity Nano Evaluation Kit</td>
+<td>1</td>
+<td>$10.61</td>
+<td>$10.61</td>
+<td>Microchip Technology</td>
+<td>DM164150</td>
+<td><a href="https://www.digikey.com/en/products/detail/microchip-technology/DM164150/11586705">DigiKey</a></td>
+<td><a href="https://www.microchip.com/">Datasheet</a></td>
+<td>PIC18F57Q43 Curiosity Nano</td>
+</tr>
+<tr>
+<td>9 V 9 W AC/DC external wall-mount (Class II) adapter, fixed blade input</td>
+<td>1</td>
+<td>$11.41</td>
+<td>$11.41</td>
+<td>Pololu</td>
+<td>1470</td>
+<td><a href="https://www.digikey.com/en/products/detail/pololu/1470/19200211">DigiKey</a></td>
+<td><a href="https://www.pololu.com/product-info-merged/1470">Datasheet</a></td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>5 V linear voltage regulator, TO-220</td>
+<td>1</td>
+<td>$1.53</td>
+<td>$1.53</td>
+<td>STMicroelectronics</td>
+<td>L7805ABV-DG</td>
+<td><a href="https://www.digikey.com/en/products/detail/stmicroelectronics/L7805ABV-DG/3945936">DigiKey</a></td>
+<td><a href="https://www.st.com/content/ccc/resource/technical/document/datasheet/41/4f/b3/b0/12/d4/47/88/CD00000444.pdf/files/CD00000444.pdf/jcr:content/translations/en.CD00000444.pdf">Datasheet</a></td>
+<td>LM7805_CM</td>
+</tr>
+<tr>
+<td>Quad operational amplifier, SOIC-14</td>
+<td>1</td>
+<td>[price]</td>
+<td>[price]</td>
+<td>Microchip Technology</td>
+<td>MCP6004 [add full orderable part number]</td>
+<td>[DigiKey link]</td>
+<td>[Datasheet link]</td>
+<td>IC-A, IC-E</td>
+</tr>
+<tr>
+<td>DC barrel jack, 5.5 × 2.1 mm, through-hole</td>
+<td>1</td>
+<td>$0.81</td>
+<td>$0.81</td>
+<td>Same Sky</td>
+<td>PJ-002AH / CP-002AH-ND</td>
+<td><a href="https://sc-b.digikey.com/en/products/detail/same-sky-formerly-cui-devices/PJ-002AH/408446?utm_source">DigiKey</a></td>
+<td><a href="https://www.sameskydevices.com/product/resource/pj-002ah.pdf">Datasheet</a></td>
+<td>J1</td>
+</tr>
+<tr>
+<td>Blue LED (SMRAZA kit)</td>
+<td>1</td>
+<td>Included in kit</td>
+<td>Included in kit</td>
+<td>SMRAZA kit</td>
+<td>Not specified</td>
+<td>PRLTA 109</td>
+<td>N/A</td>
+<td>D1</td>
+</tr>
+<tr>
+<td>Red LED (SMRAZA kit)</td>
+<td>1</td>
+<td>Included in kit</td>
+<td>Included in kit</td>
+<td>SMRAZA kit</td>
+<td>Not specified</td>
+<td>PRLTA 109</td>
+<td>N/A</td>
+<td>D2 &amp; D3</td>
+</tr>
+</tbody>
+</table>
 
 
 
