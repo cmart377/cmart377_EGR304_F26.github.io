@@ -180,3 +180,6 @@ title: Component Selection
 **Choice:** Option 1:  Texas Instruments PJ-102AH Power Jack 
 
 **Rationale:** The Texas Instruments PJ-102AH Power Jack was chosen because it is already in my possession and may work with my backup wall power adapter. If the selected power jack does not work, I will order the other one as a backup to ensure a component malfunction does not play a bigger role in the project delay. 
+
+## Pin Table
+   ![](PinLayout.png)
