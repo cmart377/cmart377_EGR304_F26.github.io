@@ -13,8 +13,8 @@ My power budget estimates the total current required for my heart rate monitor P
 * The Curiosity Nano board's total current includes the MCU and onboard debugger circuitry.
 * The total load depends on the actual Nano board current and any peripherals connected to the headers.
 * The L7805 dissipates the input/output voltage difference as heat; thermal behavior depends on mounting and PCB conditions.
-* The fuse is listed as 500 mA; its DC voltage and interrupt ratings are not specified in the provided BOM. 
+* The fuse is listed as 800 mA; its DC voltage and interrupt ratings are not specified.
 
 ## Resouces
 
-The power budget as a PDF download is available [*here*](PCBPowerBudget.pdf), and a Microsoft Excel Sheet [*here*](PCBPowerBudget.xlsx).
+The power budget is available as a PDF download [*here*](PCBPowerBudget.pdf) and as a Microsoft Excel Sheet [*here*](PCBPowerBudget.xlsx).
