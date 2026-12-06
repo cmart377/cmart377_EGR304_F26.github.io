@@ -15,12 +15,11 @@ tags:
 
 My block diagram shows my PCB acting as the processing hub of our heart rate monitor. Connor's sensor subsystem sends an analog heart rate signal to my PCB through Connector 1. My PCB converts that signal to digital and sends the result to Alessandro and Jackson through Connectors 2 and 3. The board also monitors its own temperature, and a PuTTY terminal shows "HOT" if the PCB passes around 50 degrees and "GOOD" otherwise.
 
-## How each element helps meet our team requirements
+## Block Diagram Elements 
 
-- **9 V DC adapter (Pololu 1470) and 500 mA input fuse:** The adapter supplies the board from a regulated 9 V source, and the fuse protects the input from overcurrent.
 - **L7805 regulator (9 V to 5 V):** It provides the 5 V rail that powers all the logic on the board. 
 - **Blue LED:** It is a power indicator on the 5 V rail, not part of the power path, so the board is not powered "through" it. It shows at a glance that the board is powered.
-- **PCB with PIC18F57Q43 Curiosity Nano:** It is the controller that does the analog-to-digital conversion and sends the data on to the other subsystems.
+- **PCB with PIC18F57Q43 Curiosity Nano:** It is the controller that does the analog-to-digital conversion and sends the data on to the other subsystems. This enables communication among all group members' PCBs.
 - **Connector 1 (analog input from Connor):** It carries the heart rate signal into my board. 
 - **Connectors 2 and 3 (digital output to Alessandro and Jackson):** They deliver the processed data to the other subsystems. 
 - **Spare connections:** I included extra analog and digital lines as backup in case a primary connection fails. Only one analog line (Connector 1) and one digital line each to Connectors 2 and 3 are required. 
