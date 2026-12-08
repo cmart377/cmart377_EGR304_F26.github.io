@@ -183,3 +183,21 @@ title: Component Selection
 
 ## Pin Table
    ![](PinLayout.png)
+## MCC Configuration: Pin Manager
+
+| Location | Pin Name | Module | Function | Direction | Custom Name | Analog | Start High | Weak Pullup | Open Drain | Slew Rate | Input Buffer | Advanced Input Buffer | Interrupt on Change | 
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 37 | RF1 | UART1 | RX1 | Input | IO_RF1 | – | – | – | – | ✔ | ST | – | – | 
+| 36 | RF0 | UART1 | TX1 | Output | IO_RF0 | – | – | – | – | ✔ | ST | – | – | 
+| 9 | RB1 | Pins | GPIO | Input | IO_RB1 | – | – | – | – | ✔ | ST | Standard GPIO | none | 
+| 43 | RD1 | Pins | GPIO | Output | IO_RD1 | – | – | – | – | ✔ | ST | – | – | 
+| 39 | RF3 | Pins | GPIO | Output | IO_RF3 | – | – | – | – | ✔ | ST | – | – | 
+| 3 | RD5 | Pins | GPIO | Output | IO_RD5 | – | – | – | – | ✔ | ST | – | – | 
+| 26 | RA5 | ADCC | ANx | Input | IO_RA5 | ✔ | – | – | – | ✔ | ST | – | none | 
+| 24 | RA3 | Pins | GPIO | Output | IO_RA3 | – | – | – | – | ✔ | ST | – | none | 
+| 23 | RA2 | Pins | GPIO | Input | IO_RA2 | – | – | – | – | ✔ | ST | – | none | 
+| 22 | RA1 | Pins | GPIO | Output | IO_RA1 | – | – | – | – | ✔ | ST | – | none | 
+| 16 | RB4 | Pins | GPIO | Input | IO_RB4 | – | – | ✔ | – | ✔ | ST | – | none | 
+| 11 | RB3 | Pins | GPIO | Input | IO_RB3 | – | – | – | – | ✔ | ST | – | none | 
+
+✔ = option enabled, – = option not enabled or not applicable (blank in MCC). ST = Schmitt Trigger input buffer.
