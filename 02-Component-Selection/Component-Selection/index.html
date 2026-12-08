@@ -569,6 +569,15 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#mcc-configuration-pin-manager" class="md-nav__link">
+    <span class="md-ellipsis">
+      MCC Configuration: Pin Manager
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -853,6 +862,15 @@
   <a href="#pin-table" class="md-nav__link">
     <span class="md-ellipsis">
       Pin Table
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mcc-configuration-pin-manager" class="md-nav__link">
+    <span class="md-ellipsis">
+      MCC Configuration: Pin Manager
     </span>
   </a>
   
@@ -1268,6 +1286,222 @@
 <p><strong>Rationale:</strong> The Texas Instruments PJ-102AH Power Jack was chosen because it is already in my possession and may work with my backup wall power adapter. If the selected power jack does not work, I will order the other one as a backup to ensure a component malfunction does not play a bigger role in the project delay. </p>
 <h2 id="pin-table">Pin Table</h2>
 <p><img alt="" src="../PinLayout.png" /></p>
+<h2 id="mcc-configuration-pin-manager">MCC Configuration: Pin Manager</h2>
+<table>
+<thead>
+<tr>
+<th>Location</th>
+<th>Pin Name</th>
+<th>Module</th>
+<th>Function</th>
+<th>Direction</th>
+<th>Custom Name</th>
+<th>Analog</th>
+<th>Start High</th>
+<th>Weak Pullup</th>
+<th>Open Drain</th>
+<th>Slew Rate</th>
+<th>Input Buffer</th>
+<th>Advanced Input Buffer</th>
+<th>Interrupt on Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>37</td>
+<td>RF1</td>
+<td>UART1</td>
+<td>RX1</td>
+<td>Input</td>
+<td>IO_RF1</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>✔</td>
+<td>ST</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>36</td>
+<td>RF0</td>
+<td>UART1</td>
+<td>TX1</td>
+<td>Output</td>
+<td>IO_RF0</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>✔</td>
+<td>ST</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>9</td>
+<td>RB1</td>
+<td>Pins</td>
+<td>GPIO</td>
+<td>Input</td>
+<td>IO_RB1</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>✔</td>
+<td>ST</td>
+<td>Standard GPIO</td>
+<td>none</td>
+</tr>
+<tr>
+<td>43</td>
+<td>RD1</td>
+<td>Pins</td>
+<td>GPIO</td>
+<td>Output</td>
+<td>IO_RD1</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>✔</td>
+<td>ST</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>39</td>
+<td>RF3</td>
+<td>Pins</td>
+<td>GPIO</td>
+<td>Output</td>
+<td>IO_RF3</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>✔</td>
+<td>ST</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>3</td>
+<td>RD5</td>
+<td>Pins</td>
+<td>GPIO</td>
+<td>Output</td>
+<td>IO_RD5</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>✔</td>
+<td>ST</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>26</td>
+<td>RA5</td>
+<td>ADCC</td>
+<td>ANx</td>
+<td>Input</td>
+<td>IO_RA5</td>
+<td>✔</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>✔</td>
+<td>ST</td>
+<td>–</td>
+<td>none</td>
+</tr>
+<tr>
+<td>24</td>
+<td>RA3</td>
+<td>Pins</td>
+<td>GPIO</td>
+<td>Output</td>
+<td>IO_RA3</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>✔</td>
+<td>ST</td>
+<td>–</td>
+<td>none</td>
+</tr>
+<tr>
+<td>23</td>
+<td>RA2</td>
+<td>Pins</td>
+<td>GPIO</td>
+<td>Input</td>
+<td>IO_RA2</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>✔</td>
+<td>ST</td>
+<td>–</td>
+<td>none</td>
+</tr>
+<tr>
+<td>22</td>
+<td>RA1</td>
+<td>Pins</td>
+<td>GPIO</td>
+<td>Output</td>
+<td>IO_RA1</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>✔</td>
+<td>ST</td>
+<td>–</td>
+<td>none</td>
+</tr>
+<tr>
+<td>16</td>
+<td>RB4</td>
+<td>Pins</td>
+<td>GPIO</td>
+<td>Input</td>
+<td>IO_RB4</td>
+<td>–</td>
+<td>–</td>
+<td>✔</td>
+<td>–</td>
+<td>✔</td>
+<td>ST</td>
+<td>–</td>
+<td>none</td>
+</tr>
+<tr>
+<td>11</td>
+<td>RB3</td>
+<td>Pins</td>
+<td>GPIO</td>
+<td>Input</td>
+<td>IO_RB3</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>✔</td>
+<td>ST</td>
+<td>–</td>
+<td>none</td>
+</tr>
+</tbody>
+</table>
+<p>✔ = option enabled, – = option not enabled or not applicable (blank in MCC). ST = Schmitt Trigger input buffer.</p>
 
 
 
